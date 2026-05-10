@@ -29,6 +29,7 @@ export default {
         phoneValue: "",
         pwdValue: ""
       },
+      
       fields: [
         {
           type: "input",
