@@ -13,6 +13,7 @@
         </div>
       </div>
     </div>
+    
     <!--顶部支付-->
     <div class="footer">
       <p class="money">实付:&nbsp;&nbsp; {{(videoinfo.price / 100).toFixed(2)}}</p>
