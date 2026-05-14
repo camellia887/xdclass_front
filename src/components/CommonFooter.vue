@@ -41,6 +41,7 @@ export default {
           //this.$route.path是当前路径
           if(path !== this.$route.path){
               this.$router.push(path)
+              
           }
       }
   },
