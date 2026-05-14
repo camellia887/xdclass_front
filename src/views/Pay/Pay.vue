@@ -7,6 +7,7 @@
         <div class="imgdiv">
           <img alt="课程照片" :src="videoinfo.cover_img" />
         </div>
+        
         <div class="textdiv">
           <p class="c_title">{{videoinfo.title}}</p>
           <p class="price">￥:&nbsp;&nbsp; {{(videoinfo.price / 100).toFixed(2)}}</p>
